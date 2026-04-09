@@ -1,0 +1,2 @@
+﻿src/pages/Login.tsx(113,61): error TS2322: Type '{ children: string; to: string; disabled: boolean; className: string; }' is not assignable to type 'IntrinsicAttributes & LinkProps & RefAttributes<HTMLAnchorElement>'.
+  Property 'disabled' does not exist on type 'IntrinsicAttributes & LinkProps & RefAttributes<HTMLAnchorElement>'.

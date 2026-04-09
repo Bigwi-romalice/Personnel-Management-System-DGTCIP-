@@ -1,0 +1,8 @@
+Found 5 users without employee records:
+ - bigwiromalice7@gmail.com (Role: EMPLOYEE)
+ - hr@gmail.com (Role: HR_OFFICER)
+ - employee@gmail.com (Role: EMPLOYEE)
+ - supervisor@gmail.com (Role: EMPLOYEE)
+ - admin@gmail.com (Role: ADMIN)
+
+Found 0 employees without user accounts:

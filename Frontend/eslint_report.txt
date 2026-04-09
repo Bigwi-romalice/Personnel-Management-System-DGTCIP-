@@ -1,0 +1,15 @@
+[0m[0m
+[0m[4mD:\Personnel Management System for the Treasury of Chad (DGTCIP)\Frontend\src\pages\Attendance.tsx[24m[0m
+[0m  [2m388:93[22m   [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m388:134[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m389:94[22m   [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m  [2m389:129[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4mD:\Personnel Management System for the Treasury of Chad (DGTCIP)\Frontend\src\pages\Employees.tsx[24m[0m
+[0m  [2m195:59[22m  [31merror[39m  Unexpected any. Specify a different type  [2m@typescript-eslint/no-explicit-any[22m[0m
+[0m[0m
+[0m[4mD:\Personnel Management System for the Treasury of Chad (DGTCIP)\Frontend\src\pages\PerformanceEvaluation.tsx[24m[0m
+[0m  [2m144:8[22m  [33mwarning[39m  React Hook useEffect has a missing dependency: 'fetchData'. Either include it or remove the dependency array  [2mreact-hooks/exhaustive-deps[22m[0m
+[0m[0m
+[0m[31m[1m✖ 6 problems (5 errors, 1 warning)[22m[39m[0m
+[0m[31m[1m[22m[39m[0m

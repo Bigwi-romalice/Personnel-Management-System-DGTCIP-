@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --color-premium-blue: #1E3A8A;
+  /* Deep Blue */
+  --color-premium-accent: #3B82F6;
+  /* Primary Blue */
+  --color-premium-light-blue: #DBEAFE;
+  /* Very Light Blue */
+  --color-premium-gray: #F8FAFC;
+
+  --color-premium-red: #B91C1C;
+  /* Chad Flag Red */
+  --font-sans: Inter, sans-serif;
+}
+
+@layer base {
+  :root {
+    --background: #F0F9FF;
+    /* Light blueish tint */
+    --foreground: #1E3A8A;
+    --card: #FFFFFF;
+    --card-foreground: #1E3A8A;
+    --border: #BFDBFE;
+  }
+
+  .dark {
+    --background: #0F172A;
+    --foreground: #F8FAFC;
+    --card: #1E293B;
+    --card-foreground: #F8FAFC;
+    --border: #334155;
+  }
+
+  body {
+    @apply bg-[var(--background)] text-[var(--foreground)] font-sans antialiased transition-colors duration-300;
+  }
+}
+
+@layer components {
+  .glass-morphism {
+    @apply bg-white/70 dark:bg-slate-900/70 backdrop-blur-md border border-white/20 dark:border-slate-800/20 shadow-xl;
+  }
+
+  .premium-card {
+    @apply bg-[var(--card)] rounded-2xl shadow-sm border border-[var(--border)] hover:shadow-xl hover:border-premium-accent/20 transition-all duration-300 text-[var(--card-foreground)];
+  }
+
+  .btn-primary {
+    @apply bg-premium-accent text-white px-6 py-3 rounded-2xl font-bold hover:bg-blue-600 transition-all duration-200 active:scale-95 shadow-lg shadow-blue-500/20 flex items-center justify-center gap-2;
+  }
+
+  .btn-secondary {
+    @apply bg-white dark:bg-slate-800 text-premium-blue dark:text-slate-300 px-6 py-3 rounded-2xl font-bold border-2 border-blue-50 dark:border-slate-700 hover:bg-blue-50 dark:hover:bg-slate-700 hover:border-blue-100 dark:hover:border-slate-600 transition-all duration-200 active:scale-95 flex items-center justify-center gap-2;
+  }
+
+  input:focus,
+  select:focus,
+  textarea:focus {
+    @apply outline-none border-premium-accent ring-4 ring-premium-accent/5 transition-all;
+  }
+}

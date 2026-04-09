@@ -1,0 +1,16 @@
+{
+    "name": "dgtcp-personnel-system",
+    "version": "1.0.0",
+    "description": "Personnel Management System for DGTCP",
+    "scripts": {
+        "install-all": "npm install && npm install --prefix Backend && npm install --prefix Frontend",
+        "dev": "concurrently \"npm run start --prefix Backend\" \"npm run dev --prefix Frontend\"",
+        "start": "npm run dev"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "concurrently": "^9.2.1"
+    }
+}
